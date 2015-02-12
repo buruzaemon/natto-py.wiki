@@ -22,7 +22,7 @@ Here are some simple examples for using natto-py:
 
 1.  [とりあえず使ってみよう！](../wiki/とりあえず使ってみよう！): Start using natto-py to check your MeCab and dictionary info, parse a sentence using default `chasen` format
 2. [わかち書き Parsing](../wiki/わかち書きParsing): Tokenize a sentence into its parts of speech
-3. [N-Best 読み](../wiki/N-Best-読み): Obtain the 2 best probable readings for a list of kanji
+3. [N-Best 読み](../wiki/N-Best読み): Obtain the 2 best probable readings for a list of kanji
 4. [振り仮名変換](../wiki/振り仮名変換): Converting kanji in text to furigana
 5. [出力フォーマットの指定](../wiki/出力フォーマットの指定): User-defined Output Formatting
 

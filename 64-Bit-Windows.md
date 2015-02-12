@@ -8,13 +8,17 @@ But you may encounter problems as soon as you try using a 64-bit Windows Python 
 
 When using a 64-bit Python for Windows (`MSC v.1600 64 bit (AMD64)`) with the 32-bit build of mecab on Windows, the `cffi` binding will throw up mysterious and uninformative errors.
 
-    irb(main):001:0> ENV['MECAB_PATH']='C:\\Program Files (x86)\\MeCab\\bin\\libmecab.dll'
-    
-    irb(main):002:0> require 'natto'
-    LoadError: Could not open library 'C:\Program Files (x86)\MeCab\bin\libmecab.dll': iM
-        from C:/Ruby/Ruby200-x64/lib/ruby/gems/2.0.0/gems/ffi-1.9.6-x64-mingw32/lib/ffi/
-            library.rb:133:in `block in ffi_lib'
-    
+    Python 3.4.2 (v3.4.2:ab2c023a9432, Oct  6 2014, 22:16:31) [MSC v.1600 64 bit (AMD64)] on win32
+
+    >>> os.environ['MECAB_PATH']='C:\\Program Files (x86)\\MeCab\\bin\\libmecab.dll'
+
+    >>> from natto import MeCab
+    >>> nm = MeCab()
+    Traceback (most recent call last):
+      File "F:\Python\Python34\lib\site-packages\cffi\api.py", line 400, in _load_backend_lib
+        return backend.load_library(name, flags)
+    OSError: cannot load library C:\Program Files (x86)\MeCab\bin.orig\libmecab.dll: error 0xc1
+ 
 
 The solution is to build a **64-bit** libmecab.dll, which we will use instead of the 32-bit libmecab.dll
 in your existing MeCab installation.

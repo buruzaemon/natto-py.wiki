@@ -11,7 +11,7 @@ it is *not* a C extension. natto-py will run on Mac OS, Windows and \*nix.
 2. [Installation and Configuration](Installation-and-Configuration)
 3. [Usage](Usage)
     1. [とりあえず使ってみよう！](Quick-Start)
-    2. [わかち書き Parsing](わかち書き-Parsing)
+    2. [わかち書き Parsing](わかち書きParsing)
     3. [N-Best 読み](N-Best読み)
     4. [振り仮名変換](振り仮名変換)
     5. [出力フォーマットの指定](出力フォーマットの指定)

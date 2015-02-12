@@ -26,8 +26,8 @@ Here are some simple examples for using natto-py:
 4. [振り仮名変換](../wiki/振り仮名変換): Converting kanji in text to furigana
 5. [出力フォーマットの指定](../wiki/出力フォーマットの指定): User-defined Output Formatting
 
-
 ----
+
 [Previous](Installation-and-Configuration) |
 [Home](../wiki) |
 [Next](Why-Even-Bother)

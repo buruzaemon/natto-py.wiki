@@ -63,15 +63,6 @@ On Windows, you only need the [mecab-win installer](https://code.google.com/p/me
 
 If you are on a 64-bit Windows and you use a 64-bit Python, then you might want to [build a 64-bit version of libmecab.dll](./64-bit-Windows).
 
-Installing cffi
-==========
-
-Install [`cffi`](https://cffi.readthedocs.org/en/) as you would with any Python package:
-
-    $ pip install cffi
-
-
-
 
 ----
 [Home](../wiki) |

@@ -14,9 +14,10 @@ This will automatically install [`cffi`](https://cffi.readthedocs.org/en/) as a 
 As long as the `mecab` (and `mecab-config` for \*nix and Mac OS) executables are on your `PATH`, natto-py should not require any explicit configuration. 
 
 * On \*nix and Mac OS, it queries `mecab-config` to discover the path to the `libmecab.so` or `libmecab.dylib`, respectively.
+   * `mecab-config --libs` will display the library directory and name.
 * On Windows, it queries the Windows Registry to locate the MeCab installation folder.
 * In order to convert character encodings to/from Unicode, natto-py will examine the charset of the `mecab` system dictionary.
-
+   * `mecab -D` will show the system dictionary information, including file name and charset (character encoding).
 
 ### Explicit configuration via MECAB_PATH and MECAB_CHARSET ###
 

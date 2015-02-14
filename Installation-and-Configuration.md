@@ -7,6 +7,8 @@ Install natto-py as you would any other Python package:
     $ pip install natto-py
 
 
+This will automatically install [`cffi`](https://cffi.readthedocs.org/en/) as a dependency.
+
 ### Automatic Configuration ###
 
 As long as the `mecab` (and `mecab-config` for \*nix and Mac OS) executables are on your `PATH`, natto-py should not require any explicit configuration. 

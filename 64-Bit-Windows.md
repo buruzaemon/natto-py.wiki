@@ -32,17 +32,15 @@ This is a bit involved, but stick with me.
 
 1. Install the [MeCab Binary package for MS-Windows](http://taku910.github.io/mecab/#download). This will also install the required `mecab-ipadic` system dictionary.
 
-2. Download the MeCab source [mecab-0.996.tar.gz](http://taku910.github.io/mecab/#download). Save to some temporary working folder, for example `C:\temp\MeCab`.
+1. Download and install the [Visual Studio 2015 Community Edition](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx).
 
-2. Install [Visual C++ 2008 Express Edition](http://go.microsoft.com/?linkid=7729279).
+1. Download and install [Microsoft Windows SDK for Windows 7 and .NET Framework 4](https://www.microsoft.com/en-us/download/details.aspx?id=8279).
 
-2. Install [Microsoft Windows SDK for Windows 7 and .NET Framework 3.5 SP1](http://www.microsoft.com/en-us/download/confirmation.aspx?id=3138).
+1. Download the MeCab source [mecab-0.996.tar.gz](http://taku910.github.io/mecab/#download). Save to some temporary working folder, for example `C:\temp\MeCab`.
 
-3. Get the [MeCab 0.996 source code](http://code.google.com/p/mecab/downloads/detail?name=mecab-0.996.tar.gz&can=2&q=) (mecab-0.996.tar.gz).
+1. Untar `mecab-0.996.tar.gz`, and cd into `mecab-0.996\src`.
 
-4. Untar mecab-0.996.tar.gz, and cd into `mecab-0.996\src`.
-
-5. Patch for `src\feature_index.cpp`:
+1. Patch for `src\feature_index.cpp`:
 
         # line 356, change cast from size_t to unsigned int
         

@@ -1,8 +1,8 @@
 # Building libmecab.dll on 64-bit Windows
 
-The stock [32-bit build of mecab for Windows](http://code.google.com/p/mecab/downloads/detail?name=mecab-0.996.exe&can=2&q=) works fine when using a 32-bit build of Python for Windows.
+The MeCab [Binary package for MS-Windows](http://taku910.github.io/mecab/#download) works fine when using a 32-bit build of Python for Windows.
 
-But you may encounter problems as soon as you try using a 64-bit Windows Python with MeCab.
+But you may encounter problems as soon as you try using a 64-bit Windows Python with this 32-bit MeCab.
 
 ## The Problem
 
@@ -29,7 +29,12 @@ A Solution
 
 This is a bit involved, but stick with me.
 
-1. Install [Visual C++ 2008 Express Edition](http://go.microsoft.com/?linkid=7729279).
+
+1. Install the [MeCab Binary package for MS-Windows](http://taku910.github.io/mecab/#download). This will also install the required `mecab-ipadic` system dictionary.
+
+2. Download the MeCab source [mecab-0.996.tar.gz](http://taku910.github.io/mecab/#download). Save to some temporary working folder, for example `C:\temp\MeCab`.
+
+2. Install [Visual C++ 2008 Express Edition](http://go.microsoft.com/?linkid=7729279).
 
 2. Install [Microsoft Windows SDK for Windows 7 and .NET Framework 3.5 SP1](http://www.microsoft.com/en-us/download/confirmation.aspx?id=3138).
 

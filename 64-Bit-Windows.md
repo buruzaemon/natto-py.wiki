@@ -60,7 +60,7 @@ This is a bit involved, but stick with me.
         before:  typedef unsigned long uint32_t;
         after:   /*typedef unsigned long uint32_t;*/
 
-8. Patch for `Makefile.msvc.in`:
+8. Patch for `src\Makefile.msvc.in`:
 
         # line 6, set machine flag to X64
         

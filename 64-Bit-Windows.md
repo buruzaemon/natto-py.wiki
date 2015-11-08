@@ -40,7 +40,7 @@ This is a bit involved, but stick with me.
 
 1. Untar `mecab-0.996.tar.gz`, and cd into `mecab-0.996\src`.
 
-1. Patch for `src\feature_index.cpp`:
+1. Patch for `feature_index.cpp`:
 
         # line 356, change cast from size_t to unsigned int
         
@@ -48,7 +48,7 @@ This is a bit involved, but stick with me.
         after:   case 't':  os_ << (unsigned int)path->rnode->char_type;     break;
                                     ^^^^^^^^^^^^
 
-1. Patch for `src\writer.cpp`:
+1. Patch for `writer.cpp`:
 
         # line 260, add cast to unsigned int
         
@@ -56,14 +56,14 @@ This is a bit involved, but stick with me.
         after:   case 'L': *os << (unsigned int)lattice->size(); break;
                                    ^^^^^^^^^^^^
 
-1. Patch for `src\utils.h`:
+1. Patch for `utils.h`:
 
         # line 27, comment out unnecessary typedef for uint32_t
         
         before:  typedef unsigned long uint32_t;
         after:   /*typedef unsigned long uint32_t;*/
 
-1. Patch for `src\Makefile.msvc.in`:
+1. Patch for `Makefile.msvc.in`:
 
         # line 6, set machine flag to X64
         

@@ -30,7 +30,7 @@ A Solution
 This is a bit involved, but stick with me.
 
 
-1. Download the [Visual Studio 2015 Community Edition](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx). During installation, select the Custom installation, and install Visual C++ (under Programming Languages).
+1. Download the [Visual Studio 2015 Community Edition](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx). During installation, select the Custom option to install Visual C++ (under Programming Languages).
 
 1. Download and install [Microsoft Windows SDK for Windows 7 and .NET Framework 4](https://www.microsoft.com/en-us/download/details.aspx?id=8279).
 

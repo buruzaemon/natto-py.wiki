@@ -93,7 +93,7 @@ This is a bit involved, but stick with me.
 
         call "C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\bin\x86_amd64\vcvarsx86_amd64.bat"
 
-1. Next, from the `cmd` window open to `mecab-0.996\src`, execute `nmake` and build `libmecab.dll`:
+1. Next, from that same `cmd` window opened to `mecab-0.996\src`, execute `nmake` and build `libmecab.dll`:
 
         nmake -f Makefile.msvc.in
 

@@ -48,7 +48,7 @@ This is a bit involved, but stick with me.
         after:   case 't':  os_ << (unsigned int)path->rnode->char_type;     break;
                                     ^^^^^^^^^^^^
 
-6. Patch for `src\writer.cpp`:
+1. Patch for `src\writer.cpp`:
 
         # line 260, add cast to unsigned int
         
@@ -56,14 +56,14 @@ This is a bit involved, but stick with me.
         after:   case 'L': *os << (unsigned int)lattice->size(); break;
                                    ^^^^^^^^^^^^
 
-7. Patch for `src\utils.h`:
+1. Patch for `src\utils.h`:
 
         # line 27, comment out unnecessary typedef for uint32_t
         
         before:  typedef unsigned long uint32_t;
         after:   /*typedef unsigned long uint32_t;*/
 
-8. Patch for `src\Makefile.msvc.in`:
+1. Patch for `src\Makefile.msvc.in`:
 
         # line 6, set machine flag to X64
         
@@ -89,19 +89,15 @@ This is a bit involved, but stick with me.
         after:   -DMECAB_DEFAULT_RC="\"C:\\Program Files (x86)\\mecab\\etc\\mecabrc\""
                                        ^^^^^^^^^^^^^^^^^^^^^^^
 
-9. Visual C++ 2008 is not C99-compliant. [Get the `stdint.h` and `inttypes.h` for Microsoft Visual Studio, revision 26](https://code.google.com/p/msinttypes/downloads/detail?name=msinttypes-r26.zip) (msinttypes-r26.zip)
+1. Set environment variables for building 64-bit libmecab.dll. Open up a Windows `cmd` window in the `mecab-0.996\src` folder, and execute:
 
-10. Unzip msinttypes-r26.zip, and save `stdint.h` and `inttypes.h` under the `mecab-0.996` folder. This is one level above the `mecab-0.996\src` folder where the source code lives.
+        call "C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\bin\x86_amd64\vcvarsx86_amd64.bat"
 
-11. Set environment variables for building 64-bit libmecab.dll. Open up a Windows `cmd` window in the `mecab-0.996\src` folder, and execute:
-
-        call "C:\Program Files (x86)\Microsoft Visual Studio 9.0\VC\bin\vcvarsx86_amd64.bat"
-
-12. Next, from the `cmd` window open to `mecab-0.996\src`, execute `nmake` and build `libmecab.dll`:
+1. Next, from the `cmd` window open to `mecab-0.996\src`, execute `nmake` and build `libmecab.dll`:
 
         nmake -f Makefile.msvc.in
 
-13. Copy the resulting `mecab-0.996\src\libmecab.dll` and `.exe` files to your MeCab installation's `bin` dir (back up this folder beforehand, if you need to.  Alternately, you could save the newly-built 64-bit `libmecab.dll` elsewhere,  and use the `MECAB_PATH` environment variable to reference it.
+1. Copy the resulting `mecab-0.996\src\libmecab.dll` and `.exe` files to your MeCab installation's `bin` dir (back up this folder beforehand, if you need to.  Alternately, you could save the newly-built 64-bit `libmecab.dll` elsewhere,  and use the `MECAB_PATH` environment variable to reference it.
 
 
 ----

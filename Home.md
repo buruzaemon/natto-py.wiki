@@ -1,7 +1,7 @@
 # What is natto-py? #
 
 A package leveraging FFI (foreign function interface), natto-py combines
-the [Python programming language](https://www.python.org) with [MeCab](http://code.google.com/p/mecab/),
+the [Python programming language](https://www.python.org) with [MeCab](http://taku910.github.io/mecab/),
 the part-of-speech and morphological analyzer for the Japanese language. No compiler is necessary, as
 it is *not* a C extension. natto-py will run on Mac OS, Windows and \*nix.
 

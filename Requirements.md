@@ -3,8 +3,8 @@ Requirements
 
 natto-py requires the following:
 
-* [MeCab 0.996](http://code.google.com/p/mecab/downloads/list)
-* A system dictionary, like [mecab-ipadic](https://code.google.com/p/mecab/downloads/detail?name=mecab-ipadic-2.7.0-20070801.tar.gz&can=2&q=) or [mecab-jumandic](https://code.google.com/p/mecab/downloads/detail?name=mecab-jumandic-5.1-20070304.tar.gz&can=2&q=)
+* [MeCab 0.996](http://taku910.github.io/mecab/#download)
+* A system dictionary, like [mecab-ipadic](http://taku910.github.io/mecab/#download) or [mecab-jumandic](http://taku910.github.io/mecab/#download)
 * [`cffi 0.8.6`](https://pypi.python.org/pypi/cffi/0.8.6) or greater
 
 The following Python versions are supported:

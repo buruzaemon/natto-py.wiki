@@ -61,7 +61,7 @@ On FreeBSD, you can install as a [package or compile from ports](https://www.fre
 Installing MeCab on Windows
 =======================
 
-On Windows, you only need the [mecab-win installer](https://code.google.com/p/mecab/downloads/detail?name=mecab-0.996.exe). This includes the `mecab-ipadic` dictionary.
+On Windows, you only need the [binary package for MS-Windows](http://taku910.github.io/mecab/#download). This includes the `mecab-ipadic` dictionary.
 
 If you are on a 64-bit Windows and you use a 64-bit Python, then you might want to [build a 64-bit version of libmecab.dll](./64-bit-Windows).
 

@@ -2,7 +2,7 @@
 
 ## Before You Begin Parsing
 
-Before you start using natto-py, I highly suggest trying out `mecab` from the command-line. Spend some time acquainting yourself with the many [high-level options](http://mecab.googlecode.com/svn/trunk/mecab/doc/index.html#usage-tools2) that come with MeCab. If you find that the stock output formats do not do what you want, then come up with your own. Also, please pay close attention to the encodings of both MeCab and the dictionaries used. 
+Before you start using natto-py, I highly suggest trying out `mecab` from the command-line. Spend some time acquainting yourself with the many [high-level options](http://taku910.github.io/mecab/#usage-tools2) that come with MeCab. If you find that the stock output formats do not do what you want, then come up with your own. Also, please pay close attention to the encodings of both MeCab and the dictionaries used. 
 
 ## Python Version and String-handling
 

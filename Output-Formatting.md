@@ -19,7 +19,7 @@ MeCab's default ChaSen output format take the following form:
     * reading
     * pronunciation
 
-Please refer to [MeCab: Yet Another Part-of-Speech and Morphological Analyzer, とりあえず解析してみる](http://mecab.googlecode.com/svn/trunk/mecab/doc/index.html#parse).
+Please refer to [MeCab: Yet Another Part-of-Speech and Morphological Analyzer, とりあえず解析してみる](http://taku910.github.io/mecab/#parse).
 
 
 ### Output Format Macros ###

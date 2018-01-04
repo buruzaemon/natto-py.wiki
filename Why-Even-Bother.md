@@ -2,7 +2,7 @@
 
 MeCab is distributed as a tar-ball of source code that compiles on many different platforms, including Linux, Solaris, Mac OSX, and *BSD. It also is available as a Windows executable. It can be built and run on many different platforms, making it a very convenient and powerful tool when working with Japanese text.
 
-Furthermore, there are bindings available in source-code form for Perl, Python, Java, and even Ruby.
+Furthermore, there are [bindings available in source-code form for Perl, Python, Java, and even Ruby](http://taku910.github.io/mecab/bindings.html).
 
 So why even bother creating this package?
 

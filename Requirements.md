@@ -9,10 +9,12 @@ natto-py requires the following:
 
 The following Python versions are supported:
 
-* [Python 2.7.8](https://www.python.org/download/releases/2.7.8/)
-* [Python 3.2.5](https://www.python.org/download/releases/3.2.5/)
-* [Python 3.3.5](https://www.python.org/download/releases/3.3.5/)
-* [Python 3.4.2](https://www.python.org/downloads/release/python-342/)
+* [Python 2.7](https://docs.python.org/dev/whatsnew/2.7.html)
+* [Python 3.2](https://docs.python.org/dev/whatsnew/3.2.html)
+* [Python 3.3](https://docs.python.org/dev/whatsnew/3.3.html)
+* [Python 3.4](https://docs.python.org/dev/whatsnew/3.4.html)
+* [Python 3.5](https://docs.python.org/dev/whatsnew/3.5.html)
+* [Python 3.6](https://docs.python.org/dev/whatsnew/3.6.html)
 
 
 

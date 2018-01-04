@@ -108,7 +108,7 @@ Example 3. Specifying user-defined output format `KEY`
     nm = MeCab(options={'output_format_type': 'KEY'})
 
 
-Further details may be found at [MeCab: Yet Another Part-of-Speech and Morphological Analyzer, 出力フォーマットの指定](http://mecab.googlecode.com/svn/trunk/mecab/doc/format.html)
+Further details may be found at [MeCab: Yet Another Part-of-Speech and Morphological Analyzer, 出力フォーマットの指定](http://taku910.github.io/mecab/format.html)
 
 ----
 [Previous](Node-Parsing-posid) |

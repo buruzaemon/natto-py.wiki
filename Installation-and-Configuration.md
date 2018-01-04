@@ -7,7 +7,7 @@ Install natto-py as you would any other Python package:
     $ pip install natto-py
 
 
-This will automatically install [`cffi`](https://cffi.readthedocs.org/en/) as a dependency.
+This will automatically install [`cffi`](https://bitbucket.org/cffi/cffi) as a dependency.
 
 ### Automatic Configuration ###
 

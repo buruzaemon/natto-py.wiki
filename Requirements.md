@@ -4,7 +4,7 @@ Requirements
 natto-py requires the following:
 
 * [MeCab 0.996](http://taku910.github.io/mecab/#download)
-* A system dictionary, like [mecab-ipadic](http://taku910.github.io/mecab/#download) or [mecab-jumandic](http://taku910.github.io/mecab/#download)
+* A system dictionary, like [IPA](http://taku910.github.io/mecab/#download), [Juman](http://taku910.github.io/mecab/#download) or [Unidic](http://taku910.github.io/mecab/#download)
 * [`cffi 0.8.6`](https://pypi.python.org/pypi/cffi/0.8.6) or greater
 
 The following Python versions are supported:

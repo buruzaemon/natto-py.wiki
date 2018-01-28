@@ -8,6 +8,8 @@ Sets `STR` as the user-defined node format. Output for morphemes that exist and 
 
 *Use single-quotes to preserve format options that contain escape chars.*
 
+*When specifying node format, you should also specify formatting for unknown morphemes not found in the dictionary. Please also see [unk-format](unk-format).*
+
 ----
 [Previous](max-grouping-size) |
 [Supported MeCab Options Top](Supported-MeCab-Options) |

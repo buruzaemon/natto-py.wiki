@@ -24,6 +24,9 @@ For example, if you wish to override the [`node-format`](node-format) and [`unk-
                 'output_format_type':''})
 
 
+Please also see [Node-formatting ignored when using Unidic unless -O is set to empty string #99](https://github.com/buruzaemon/natto-py/issues/99).
+
+
 ----
 [Previous](lattice-level) |
 [Supported MeCab Options Top](Supported-MeCab-Options) |

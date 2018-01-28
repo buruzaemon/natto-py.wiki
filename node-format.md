@@ -10,7 +10,7 @@ Sets `STR` as the user-defined node format. Output for morphemes that exist and 
 
 *When specifying node format, you should also specify formatting for unknown morphemes not found in the dictionary. Please also see [`unk-format`](unk-format).*
 
-*When overriding an existing, named format, you must unset that output format type by specifying an empty string. Please also see [`output-format-type`](output-format-type).*
+*When overriding an existing, default format, you must unset that output format type by specifying an empty string. Please also see [`output-format-type`](output-format-type).*
 
 ----
 [Previous](max-grouping-size) |

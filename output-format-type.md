@@ -20,8 +20,9 @@ Assume the following "foo" format is defined the `mecabrc` file:
 
 If you wish to override the [`node-format-foo`](node-format-foo) and [`unk-format-foo`](unk-format-foo), you must also unset the "foo" format using `output-format-type`. Here is an example using key-value format:
 
-    opts = {'node-format': r'%m,%f[8]\n',
-            'unk-format': r'?,?\n'}
+    nm = MeCab({'node_format': r'%m,%f[8]\n', 
+                'unk_format': r'?,?\n', 
+                'output_format_type':''})
 
 
 ----

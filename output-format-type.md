@@ -9,16 +9,16 @@ Sets output format type (chasen, chasen2, wakati, yomi, none, ...).
 When overriding an existing, named format using [`node-format`](node-format), [`unk-format`](unk-format), [`bos-format`](bos-format) and/or [`eos-format`](eos-format), you must must first unset the named format by specifying an empty string with `output-format-type`.
 
 
-Assume the following "foo" format is defined the `mecabrc` file:
+Assume the following default format is defined in the `mecabrc` file:
 
-    ; foo format
-    node-format-foo = %m\n 
-    unk-format-foo = ?\n
-    bos-format-foo = %S\n
-    eos-format-foo = EOS\n
+    ; default format
+    node-format = %m\n 
+    unk-format = ?\n
+    bos-format = %S\n
+    eos-format = EOS\n
 
 
-If you wish to override the [`node-format-foo`](node-format-foo) and [`unk-format-foo`](unk-format-foo), you must also unset the "foo" format using `output-format-type`. Here is an example using key-value format:
+If you wish to override the [`node-format`](node-format) and [`unk-format`](unk-format), you must also unset the default format using `output-format-type`. Here is an example using key-value format:
 
     nm = MeCab({'node_format': r'%m,%f[8]\n', 
                 'unk_format': r'?,?\n', 

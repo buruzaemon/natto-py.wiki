@@ -6,7 +6,7 @@ Sets output format type (chasen, chasen2, wakati, yomi, none, ...).
 * short format: `-O TYPE` (String)
 * key-value format: `'output_format_type': TYPE`
 
-When overriding an existing, named format using [node-format](node-format), [unk-format](unk-format), [bos-format](bos-format) and/or [eos-format](eos-format), you must must first unset the named format by specifying an empty string with `output-format-type`.
+When overriding an existing, named format using [`node-format`](node-format), [unk-format](unk-format), [bos-format](bos-format) and/or [eos-format](eos-format), you must must first unset the named format by specifying an empty string with `output-format-type`.
 
 ----
 [Previous](lattice-level) |

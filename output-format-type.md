@@ -18,6 +18,8 @@ Assume the following "foo" format is defined the `mecabrc` file:
     eos-format-foo = EOS\n
 
 
+If you wish to override the [`node-format-foo`](node-format-foo) and [`unk-format-foo`](unk-format-foo), you must also unset the "foo" format using `output-format-type`. Here is an example using key-value format:
+
 ----
 [Previous](lattice-level) |
 [Supported MeCab Options Top](Supported-MeCab-Options) |

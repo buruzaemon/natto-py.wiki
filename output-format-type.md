@@ -17,7 +17,7 @@ Assume the following default format is defined in the `mecabrc` file:
     eos-format = EOS\n
 
 
-For example, if you wish to override the [`node-format`](node-format) and [`unk-format`](unk-format), you must also unset the default format using `output-format-type`. Here is an example using key-value format:
+For example, if you wish to override the [`node-format`](node-format) and [`unk-format`](unk-format), in this case you must also unset the default format using `output-format-type`. Here is an example using key-value format:
 
     nm = MeCab({'node_format': r'%m,%f[8]\n', 
                 'unk_format': r'?,?\n', 

@@ -8,13 +8,12 @@ Sets output format type (chasen, chasen2, wakati, yomi, none, ...).
 
 When overriding an existing, named format using [`node-format`](node-format), [`unk-format`](unk-format), [`bos-format`](bos-format) and/or [`eos-format`](eos-format), you must must first unset the named format by specifying an empty string with `output-format-type`.
 
-`
-; foo format
-node-format-foo = %m\n
-unk-format-foo = ?\n
-bos-format-foo = %S\n
-eos-format-foo = EOS\n
-`
+    ; foo format
+    node-format-foo = %m\n 
+    unk-format-foo = ?\n
+    bos-format-foo = %S\n
+    eos-format-foo = EOS\n
+
 
 ----
 [Previous](lattice-level) |

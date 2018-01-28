@@ -8,6 +8,8 @@ Sets `STR` as the user-defined beginning-of-sentence marker format. Virtual node
 
 *Use single-quotes to preserve format options that contain escape chars.*
 
+*When overriding an existing, default `bos-format` value, you must unset that output format type by specifying an empty string. Please also see [`output-format-type`](output-format-type).*
+
 ----
 [Previous](unk-format) |
 [Supported MeCab Options Top](Supported-MeCab-Options) |

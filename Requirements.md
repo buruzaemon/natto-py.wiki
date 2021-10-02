@@ -7,16 +7,15 @@ natto-py requires the following:
 * A system dictionary, like [IPA](http://taku910.github.io/mecab/#download), [Juman](http://taku910.github.io/mecab/#download) or [Unidic](http://taku910.github.io/mecab/#download)
 * [`cffi 0.8.6`](https://pypi.python.org/pypi/cffi/0.8.6) or greater
 
-The following Python versions are supported:
+The following Python 3 versions are supported:
 
-* [Python 2.7](https://docs.python.org/dev/whatsnew/2.7.html)
-* [Python 3.2](https://docs.python.org/dev/whatsnew/3.2.html)
-* [Python 3.3](https://docs.python.org/dev/whatsnew/3.3.html)
-* [Python 3.4](https://docs.python.org/dev/whatsnew/3.4.html)
 * [Python 3.5](https://docs.python.org/dev/whatsnew/3.5.html)
 * [Python 3.6](https://docs.python.org/dev/whatsnew/3.6.html)
+* [Python 3.7](https://docs.python.org/dev/whatsnew/3.7.html)
+* [Python 3.8](https://docs.python.org/dev/whatsnew/3.8.html)
+* [Python 3.9](https://docs.python.org/dev/whatsnew/3.9.html)
 
-
+If you are using Python 2, please use [`natto-py` version 0.9.2](https://pypi.org/project/natto-py/0.9.2/).
 
 Installing MeCab from source
 =======================
